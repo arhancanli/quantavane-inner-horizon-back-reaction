@@ -1,0 +1,547 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.05cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}[section]\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}\newtheorem{remark}[lemma]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}\newcommand{\eps}{\varepsilon}\newcommand{\half}{\tfrac12}
+\newcommand{\ka}{\kappa}\newcommand{\La}{\Lambda}\newcommand{\om}{\omega}\newcommand{\vr}{\varrho}\newcommand{\vs}{\varsigma}
+\newcommand{\rb}{\bar r}\newcommand{\cM}{\mathcal M}\newcommand{\cN}{\mathcal N}\newcommand{\cD}{\mathcal D}\newcommand{\cQ}{\mathcal Q}
+\newcommand{\cR}{\mathcal R}\newcommand{\cV}{\mathcal V}\newcommand{\cG}{\mathcal G}\newcommand{\cT}{\mathcal T}
+\newcommand{\sU}{\mathsf U}\newcommand{\sC}{\mathsf C}\newcommand{\lP}{\ell_{\rm P}}\newcommand{\cl}{{\rm cl}}\newcommand{\elm}{{\rm em}}
+\newcommand{\dd}{\partial}
+\emergencystretch=2.5em\linespread{0.98}
+\title{\vspace{-14mm}The quantum energy flux at the inner horizon\\ of a charged black hole that settles down,\\ and its back-reaction}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 31 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We consider a free scalar field of mass $m>0$ on spherically symmetric space-times that approach a static charged black hole with positive cosmological constant at late times. We assume that the metric converges at a rate integrable in time, and that near the inner horizon $V=0$ its deviation is smooth up to a part of size $|V|^\beta$, $\beta>1$, with conormal bounds. We prove that in every Hadamard state $\langle T_{VV}\rangle\sim C/V^2$, where $C$ is the coefficient of the Unruh state on the static hole times a ratio of areas. No other decay rate is used. Consequences for semiclassical gravity, if solutions exist and $C\ne0$: a metric that solves the $VV$ component of the semiclassical Einstein equation, possibly only approximately and with classical matter, leaves this class at some $|V|\ge c\,(\hbar|C|)^{1/\beta}$, for small $\hbar$. For a sample hole and $\beta=2$ this concerns about the last half Planck time before the crossing, where the equation itself may fail. For fixed $\hbar$ a hole can settle down to a static hole with smooth inner horizon only if event and cosmological horizon have equal temperatures and $C=0$; published figures suggest that this does occur for some $m$. Rotation, zero cosmological constant, and what replaces the inner horizon are not treated.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question}
+A charged static black hole has an inner horizon. Beyond it the past no longer determines the future. For a positive cosmological constant small classical perturbations can leave this horizon rather regular if the charge is close to its maximal value \cite{HV,CCDHJ,WE}. For quantum fields Hollands, Wald and Zahn \cite{HWZ} found something else. Let $V<0$ be a regular coordinate that vanishes on the inner horizon, for example the affine parameter along light rays that cross it. On a \emph{fixed} Reissner--Nordstr\"om--de Sitter (RNdS) hole the energy flux of a free field through the horizon satisfies
+\begin{equation}\label{intro}
+\langle T_{VV}\rangle\ \sim\ \frac C{V^2}\qquad(V\to0^-)
+\end{equation}
+in every Hadamard state, with a number $C$ that does not depend on the state. They needed a sufficiently large spectral gap; Hintz and Klein \cite{HK} need only a positive gap and include rotating holes. For most parameters $C\ne0$ \cite{HKZ,QCH}.
+
+What does this do to the geometry? Hollands, Wald and Zahn remark \cite[p.~6]{HWZ}: if \eqref{intro} is inserted into the Einstein equation, then $R_{VV}\sim1/V^2$, bodies are stretched or crushed without limit, and the space-time presumably cannot be continued, not even as a weak solution. The remark takes the flux of the static hole and inserts it afterwards. In a solution of the semiclassical Einstein equation the metric is not static. It changes, and at best it settles down. So two questions remain. Is the coefficient $C$ the same on a background that only approaches the static one? And how close to the inner horizon can a solution stay regular?
+
+\subsection{Results}
+We treat a free, minimally coupled scalar field of mass $m>0$, spherically symmetric metrics (the state need not be symmetric), and $\La>0$. Units are $G=c=1$; $\hbar=\lP^2$ is written out where it matters.
+
+\smallskip\noindent\textbf{1. The flux is stable (Theorem~\ref{T1}).} This is the main result. Let the metric approach a static charged hole at a rate that is integrable in time, and let its deviation near the inner horizon be smooth up to a part of size $|V|^\beta$ with some $\beta>1$. Then \eqref{intro} holds in every Hadamard state. $C$ is the coefficient of the Unruh state on the static hole, multiplied by $r_-^2/r_\infty^2$, where $r_\infty$ is the area radius of the dynamical horizon at the point considered. One might fear a competition between the blue-shift at the inner horizon and the rate at which the metric settles down. There is none: the blue-shift acts on the leading term and on the errors in the same way, and integrability in time is enough.
+
+\smallskip\noindent\textbf{2. Back-reaction (Theorem~\ref{T2}).} Let $C\ne0$ and let metrics $g_\hbar$ solve the $VV$ component of the semiclassical Einstein equation, exactly or up to an error that is small compared with the quantum term. Classical matter with non-negative flux is allowed if $C>0$, and classical matter with decaying flux if $C<0$. Then for small $\hbar$ the metric leaves the class of result 1 before the inner horizon is reached, at a distance
+\begin{equation}\label{introbound}
+|V|\ \ge\ c\,(\hbar|C|)^{1/\beta} .
+\end{equation}
+This is small. For the sample hole of Section~\ref{sec:size} and $\beta=2$, which means bounded curvature, the statement concerns about the last \emph{half Planck time} before a freely falling body crosses the horizon, however large the hole is. Whether the semiclassical equation can be trusted there is not known.
+
+\smallskip\noindent\textbf{3. Holes that settle down for ever (Corollary~\ref{C3}).} Let $\hbar$ be fixed. A solution can approach a static hole with a smooth inner horizon only if the event horizon and the cosmological horizon have the same temperature \emph{and} $C=0$. The first condition is trivial: otherwise the hole gains or loses mass at a constant rate. The second has content only for equal temperatures. For RNdS holes they are equal if and only if the charge equals the mass, and a heuristic argument says that evaporation drives a hole with a neutral field towards this case (Section~\ref{sec:luke}). There $C=0$ is not excluded: published figures of \cite{HKZ} suggest that it occurs for some mass $m$ of the field.
+
+\smallskip\noindent\textbf{4. First-order response (Corollary~\ref{C4}).} If $C\ne0$, the first-order response of the metric to the quantum stress tensor is not in $H^1_{\rm loc}$ at the inner horizon, in any gauge and also on a dynamical background of the class.
+
+\subsection{What is assumed, and what is not shown}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Results 2 and 3 are of the form ``if a solution with these properties exists, then''. We do not prove that solutions of the semiclassical equation exist. The equation has runaway solutions already near flat space \cite{GMMPS}, so staying close to a classical hole for a long time is a real restriction.
+\item The metrics are spherically symmetric, $\La>0$, $m>0$, and the coupling is minimal. Rotating holes and $\La=0$ are not treated.
+\item The class of metrics matters. ``A little better than $C^1$'' would not describe it: each further derivative $\dd_V$ may cost a factor $1/|V|$ but not more (\emph{conormal} bounds). For $\beta=1$ the argument stops, and there is a reason for it (Section~\ref{sec:edge}). So we do not exclude continuations of low regularity, such as continuous metrics with square integrable Christoffel symbols.
+\item We do not say what replaces the inner horizon. We do not claim that determinism holds or that a form of strong cosmic censorship is true. The conjecture of Ju\'arez-Aubry on Cauchy horizons in semiclassical gravity \cite[Conjecture~9]{JA} is not decided here (Section~\ref{sec:conj}).
+\item For a static hole other than RNdS the existence of the Unruh state is an assumption (Section~\ref{sec:static}).
+\end{itemize}
+
+\subsection{Earlier work}\label{sec:earlier}
+\emph{Fixed background.} The leading term \eqref{intro} and its universality are due to \cite{HWZ,HK}. Numbers for $C$ on RNdS are in \cite{HKZ}, for $\La=0$ in \cite{ZLO}. The mode sum, its convergence, the sign near maximal charge and $C\ne0$ for almost all parameters are in our papers \cite{QCH,CQ}; what we quote from them is listed in Section~\ref{sec:which}. For massive fields other components of the stress tensor diverge at the inner horizon as well (Casals, Pisani and Taylor \cite{CPT}); we use only the $VV$ component. Gralla, Mizuno and Salamat \cite{GMS} show, with a method of Fredenhagen and Haag \cite{FH}, that a massless field on a fixed Schwarzschild hole approaches the Unruh state if its state is regular on the horizon, looks like the vacuum at infinity and has decaying correlations. Section~\ref{sec:settle} proves such a statement for every Hadamard state, for $\La>0$ and $m>0$, on a background that changes with time.
+
+\emph{Back-reaction.} McMaken \cite[Section~IV]{McM} inserts the flux at the inner horizon of a Kerr hole into the Einstein equation. He gives the order of the back-reaction as, in our notation, $(e^{\ka v}\lP/M)^2$ and restricts himself to the region where the geometry is still close to that of Kerr. This is the scale of \eqref{introbound} for $\beta=2$. Two-dimensional models and the Polyakov approximation, with a moving inner horizon, are studied in \cite{BBCG1,BBCG2,BHS,CDLV,ALS}, the interior of an evaporating charged hole numerically in \cite{Ar}, where an analytic approximation of Ori and Zilberman is tested, and a two-dimensional model of RNdS holes in \cite{Ea}. The structure of the singularity that quantum fields may cause at a Cauchy horizon is discussed in \cite{SM}. The response of a Cauchy horizon with $\La>0$ to classical perturbations is the subject of \cite{Li}.
+
+Closest to results 2 and 4 is an entry of 29 December 2026 by Tianyu Chen (The University of Texas at Austin) in the public problem collection Physics Commons \cite{Chen}. It is self-published and described there as a partial result. For families of metrics that depend smoothly on $\hbar$ around a static RN or RNdS hole, Chen shows that the first-order metric cannot be $C^2$ across the inner horizon if $C\ne0$ (Theorem~2(b) there), notes that the change of the metric is no longer small at $|V|\sim\hbar$, and finds formal solutions of the equation with fourth-order terms that have logarithms $V\ln(-V)$. The background is static throughout. A reviewer asks in the same entry to restrict the states, or to prove that the coefficient of $V^{-2}$ is the same for any initial Hadamard state. For static RNdS holes such a proof is in \cite{HWZ,HK}. Theorem~\ref{T1} gives one for the changing metrics considered here. Section~\ref{sec:edge} uses Chen's formal solutions.
+
+\emph{Equal temperatures.} RNdS holes with $|Q|=M$ were studied by Romans \cite{Ro}, who called them lukewarm. For quantum fields on them see \cite{WY,BO}, for static solutions of the semiclassical equation near them in a large-mass approximation \cite{MZ}, for a two-dimensional estimate of the end state \cite{GNM}, and for a thermodynamic model \cite{EKM}. As far as their abstracts show, these papers do not discuss the flux at the inner horizon.
+
+Our search for earlier work was limited; it is described in Section~\ref{sec:search}.
+
+\section{Setting and statements}
+\subsection{Static holes and their Unruh state}\label{sec:static}
+Let
+\begin{equation}\label{g0}
+g_0=-a(\rb)\,dt^2+\frac{d\rb^2}{b(\rb)}+\rb^2d\sigma^2,
+\end{equation}
+where $d\sigma^2$ is the metric of the unit sphere, $a$ and $b$ are smooth near $[r_-,r_c]$, $a/b$ is smooth and positive, $a$ and $b$ have simple zeros at $0<r_-<r_+<r_c$ and no others, and $a,b>0$ in the exterior $(r_+,r_c)$, $a,b<0$ in the interior $(r_-,r_+)$. The surface gravities are $\ka_j=\half\sqrt{a'(r_j)b'(r_j)}$; we write $\ka=\ka_-$. The main example is RNdS,
+\begin{equation}\label{RN}
+a=b=f:=1-\frac{2M}\rb+\frac{Q^2}{\rb^2}-\frac{\La\rb^2}3 .
+\end{equation}
+
+In the interior let $d\rb/ds=-\sqrt{ab}$, so $s\to\infty$ at $r_-$, and let $u=t-s$, $v=t+s$. Then
+\begin{equation}\label{Om0}
+g_0=\Omega_0^2\,du\,dv+\rb^2d\sigma^2,\qquad\Omega_0^2=|a| .
+\end{equation}
+The future is the direction of increasing $s$; along it $v$ increases and $u$ \emph{decreases}. Near $r_-$ both $\Omega_0^2e^{\ka(v-u)}$ and $\rb$ are smooth functions of $e^{-\ka(v-u)}=e^{-2\ka s}$. The coordinates $V=-e^{-\ka v}$ and $U=-e^{\ka u}$ are regular across the piece $\{V=0,\ U<0\}$ of the inner horizon. We study this piece. It is reached for $v\to\infty$ at finite $u$, and $u\to\infty$ on it is timelike infinity $i^+$. For $b\in\R$ let $U_b=e^{-\ka b}U$ and $V_b=e^{\ka b}V$; we call $(U_b,V_b)$ the \emph{frame} $b$. The translation $t\mapsto t+b$ maps the frame $0$ to the frame $b$, and $U_b\approx-1$ for $u\approx b$. For every tensor $T_{vv}=(\ka V)^2T_{VV}$.
+
+\smallskip\noindent\textbf{The field.} $(\Box_g-m^2)\Phi=0$ with $m>0$, quantised for $\hbar=1$. A state $\om$ enters only through its two-point function $w_\om(x,x')=\om(\Phi(x)\Phi(x'))$, which may contain a classical part. $T_{ab}[\om;g]$ is the stress tensor $\dd_a\Phi\,\dd_b\Phi-\half g_{ab}(\dd^c\Phi\,\dd_c\Phi+m^2\Phi^2)$, renormalised by point splitting with the Hadamard parametrix \cite{Mo}. The known ambiguity \cite{HW} consists of constant multiples of $m^4g_{ab}$, $m^2G_{ab}$ and of two conserved local tensors $I_{ab},J_{ab}$ with up to four derivatives of $g$. It is fixed once and for all and may be different from zero.
+
+\smallskip\noindent\textbf{The Unruh state.} We assume:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(U1)] There is a Hadamard state $\sU$ on $\{r_-<\rb<r_c+2\eps_1\}$, for some $\eps_1>0$, that is invariant under $t$-translations. Here the region extends across the \emph{future} event horizon and the \emph{future} cosmological horizon.
+\item[(U2)] In the exterior $\sU$ is the usual Unruh state: the modes that come from the past event horizon have the temperature $\ka_+/2\pi$, those from the past cosmological horizon $\ka_c/2\pi$.
+\end{itemize}
+For RNdS with $m>0$ both hold: the state is defined in this way by Hollands, Wald and Zahn and is Hadamard there \cite[Theorem~4.6]{HWZ}. For other static holes (U1) and (U2) are assumptions of this paper. (U2) is used only in Corollary~\ref{C3}(b). The two-point function of a state as in (U1) is unique (Remark~\ref{unique}); in particular it is invariant under rotations.
+
+\subsection{Metrics that settle down}\label{sec:class}
+Let $t_*=t+h(\rb)$ be a time function of $g_0$ with uniformly spacelike level sets, regular across the future event horizon and the future cosmological horizon. The coordinate $v$ is regular across the future event horizon and continues to the exterior; we normalise $h$ such that $t_*\le v$ for $\rb<r_c$. Fix large numbers $s_0,u_0$, put $r_1=\rb(s_0+3)$, and let for $0<T\le\infty$
+\begin{equation}\label{MT}
+\cM_T=\{0<t_*<T,\ r_1<\rb<r_c+2\eps_1\}\ \cup\ \{s>s_0,\ u>u_0-1,\ v<T\} ,
+\end{equation}
+with $u_0$ so large that $t_*>1$ in the second set. $\cM=\cM_\infty$.
+
+Fix $\beta>1$, constants $C_0,C_1,\dots$, and a function $\delta:[0,\infty)\to(0,\infty)$ that does not increase, with
+\begin{equation}\label{delta}
+\delta(\tau)\to0,\qquad\int_0^\infty\delta(\tau)\,d\tau<\infty,\qquad\delta(0)\le\delta_* .
+\end{equation}
+Here $\delta_*>0$ is a small number that depends on $g_0,m,\beta$ and the $C_k$. A smooth spherically symmetric metric $g$ belongs to the class $\cG_\beta(\delta)$ on $\cM_T$ if for every $k$
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[(H1)] for $\rb\ge r_1$: $\ \|g-g_0\|_{C^k(\tau\le t_*\le\tau+1)}\le C_k\,\delta(\tau)$, in the coordinates $(t_*,\rb)$ and on the sphere;
+\item[(H2)] for $s\ge s_0$: $\ g=\Omega^2du\,dv+r^2d\sigma^2$ with $\Omega^2=\Omega_0^2(1+\vs)$ and $r=\rb+\vr$, and each $h\in\{\vs,\vr\}$ is a sum $h=h_S+h_C$ with, for $i+j\le k$,
+\begin{align}
+&|\dd_u^i\,(e^{\ka(v-u)}\dd_v)^j\,h_S|\le C_k\,\delta(u),\label{S}\\
+&|\dd_u^i\,\dd_v^j\,h_C|\le C_k\,\delta(u)\,e^{-\beta\ka(v-u)} .\label{C}
+\end{align}
+\end{itemize}
+In words: $h_S$ is smooth up to $V=0$, uniformly in every frame $b$ for $u\approx b$. $h_C$ has the size $|V_b|^\beta$ there, and each further derivative $\dd_V$ costs at most a factor $1/|V_b|$. So $g$ extends to $V=0$ as a $C^1$ metric with H\"older continuous first derivatives, and for $\beta=2$ the curvature is bounded. For $V<0$ the metric is smooth; there $T_{ab}[\om;g]$ is an ordinary smooth function, and nothing is claimed at $V=0$ itself. $h_S$ may be any small smooth function of $u$ at $V=0$. So the area radius
+\[r_\infty(u):=\lim_{v\to\infty}r(u,v)\]
+may change along the horizon. That $\delta(0)$ is small means that we look at a part of the horizon near $i^+$.
+
+By a \emph{Hadamard state} on $(\cM_T,g)$ we mean a state on this region with the Hadamard property there; nothing is assumed at $V=0$. Its size is measured by the \emph{local Hadamard norms} $N^n$, which are defined in \eqref{N}: $C^n$ norms of $w_\om-H_g$ for neighbouring points, where $H_g$ is the Hadamard parametrix.
+
+\subsection{The main theorem}
+\begin{theorem}[stability of the flux]\label{T1}
+Let $g_0$ satisfy \textup{(U1)} and $m>0$. The limit
+\begin{equation}\label{K}
+K=K(g_0,m):=\lim_{\rb\to r_-}T_{vv}[\sU;g_0](\rb)
+\end{equation}
+exists. Let $g$ be in $\cG_\beta(\delta)$ on $\cM$, $\beta>1$, and let $\om$ be any Hadamard state on $(\cM,g)$.
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[\textup{(i)}] $T_{ab}[\om;g](t_*=\tau,\cdot)\to T_{ab}[\sU;g_0]$ as $\tau\to\infty$, uniformly on $r_2\le\rb\le r_c+\eps_1$ with $r_2=\rb(s_0+2.5)>r_1$, for the components in $(t_*,\rb)$ and on the sphere. For this only \textup{(H1)} is needed.
+\item[\textup{(ii)}] $T_{vv}[\om;g]-K\,r_-^2/r^2\to0$ as $v-u\to\infty$, uniformly in $u\ge u_0$ and on the sphere. So for every $u\ge u_0$
+\begin{equation}\label{main}
+T_{VV}[\om;g]\ =\ \frac{K}{\ka^2}\,\frac{r_-^2}{r_\infty(u)^2}\;\frac{1+o(1)}{V^2}\qquad(V\to0^-)\quad\text{if }K\ne0,
+\end{equation}
+and $V^2T_{VV}[\om;g]\to0$ if $K=0$.
+\item[\textup{(iii)}] \emph{Uniform version.} For every $\eta>0$ there are $v_*$ and $\eps_*>0$, which depend only on $g_0,m,\beta,(C_k),\delta,(B_n),u_0,s_0,\eta$, with the following property. Let $0\le\eps\le1$, let $g$ be in $\cG_\beta(\delta+\eps)$ on $\cM_T$, where $\delta+\eps$ takes the place of $\delta$ in \textup{(H1)}, \eqref{S}, \eqref{C}, let $\om$ be a Hadamard state on $(\cM_T,g)$ with $N^n\le B_n$ at $t_*=\half$ for every $n$, and let $\eps(1+T)\le\eps_*$. Then
+\[\bigl|T_{vv}[\om;g](x)-K\,r_-^2/r(x)^2\bigr|\le\eta\qquad\text{if }u_x=u_0,\ \ v_*\le v_x\le T-1 .\]
+\end{enumerate}
+\end{theorem}
+In \eqref{intro} $C=K/\ka^2$ for the static hole. For $g=g_0=$ RNdS part (ii) is the theorem of \cite{HWZ,HK}; our proof does not use a decay rate for solutions of the wave equation on $g_0$, only that they decay. We expect that finitely many of the constants $C_k,B_n$ are enough in every part, but we have not shown this.
+
+\subsection{The semiclassical equation}
+The semiclassical Einstein equation with an electromagnetic field and classical matter is
+\begin{equation}\label{SCE}
+G_{ab}+\La g_{ab}=8\pi\bigl(T^{\elm}_{ab}+T^\cl_{ab}+\hbar\,T_{ab}[\om;g]\bigr).
+\end{equation}
+For a spherically symmetric electromagnetic field without charges $T^{\elm}_{vv}=0$, and $g_{vv}=0$. So the $vv$ component of \eqref{SCE} is $R_{vv}=8\pi(T^\cl_{vv}+\hbar T_{vv}[\om;g])$. Theorem~\ref{T2} uses only this component, only on one line $u=u_0$, and only approximately.
+
+\begin{theorem}[closeness ends before the inner horizon]\label{T2}
+Let $g_0$ be an RNdS hole, $m>0$, $K=K(g_0,m)\ne0$ and $1<\beta\le2$. For $0<\hbar\le\hbar_1$ let $T_\hbar\in(u_0+2s_0,\infty]$ and $\eps_\hbar\ge0$ with $\eps_\hbar\ln(1/\hbar)\to0$ for $\hbar\to0$. Let $g_\hbar$ be in $\cG_\beta(\delta+\eps_\hbar)$ on $\cM_{T_\hbar}$, let $\om_\hbar$ be Hadamard states on $(\cM_{T_\hbar},g_\hbar)$ with $N^n\le B_n$ at $t_*=\half$, and let $\cT_\hbar(v)$ be functions with
+\begin{equation}\label{Tcl}
+\cT_\hbar\ge0\ \ \text{if }K>0,\qquad|\cT_\hbar(v)|\le C_0\,(\delta(u_0)+\eps_\hbar)\,e^{-\beta\ka(v-u_0)}\ \ \text{if }K<0 .
+\end{equation}
+Suppose that on $u=u_0$, $u_0+2s_0<v<T_\hbar$,
+\begin{equation}\label{approx}
+\bigl|R_{vv}[g_\hbar]-8\pi\cT_\hbar-8\pi\hbar\,T_{vv}[\om_\hbar;g_\hbar]\bigr|\le2\pi\hbar\,|K| .
+\end{equation}
+Then there are $c>0$ and $\hbar_0>0$, which depend only on $g_0,m,\beta,(C_k),\delta,(B_n),u_0,s_0$ and the function $\hbar\mapsto\eps_\hbar$, with
+\begin{equation}\label{bound}
+e^{-\ka(T_\hbar-u_0)}\ \ge\ c\,(\hbar|K|)^{1/\beta}\qquad\text{for all }\hbar<\hbar_0 .
+\end{equation}
+\end{theorem}
+The left side is $|V_b|$ for $b=u_0$ at the end of the region. Up to a bounded factor it is the affine parameter from the inner horizon along $u=u_0$, measured in the frame $b=u_0$. In particular $T_\hbar<\infty$: for small $\hbar$ no such metric stays in the class up to $V=0$.
+
+\emph{Exact solutions.} If $g_\hbar$ solves \eqref{SCE} with $T^\cl_{vv}=\cT_\hbar$, then \eqref{approx} holds with $0$ on the right. $T^\cl$ may be the stress tensor of a classical field of size one; then $\om_\hbar$ is the state after this classical part has been taken out, and the bounds $B_n$ are asked for it alone. \emph{Approximate solutions.} It is enough that the error in \eqref{approx} is at most a quarter of the quantum term. So the theorem also applies to the order-reduced equation and to metrics that come from perturbation theory. \emph{Why $\delta$ and $\eps_\hbar$.} $\delta$ describes the classical decay. Without classical matter it is only a choice of coordinates, because by Birkhoff's theorem and \eqref{SCE} the exterior metric changes at a rate $O(\hbar)$. $\eps_\hbar$ takes up slow changes of order $\hbar T$, such as the change of the mass of the hole.
+
+\begin{corollary}[fixed $\hbar$, infinite time]\label{C3}
+Let $\hbar>0$ be fixed, let $g_0$ satisfy \textup{(U1)}, \textup{(U2)}, and let $g$ satisfy \textup{(H1)} for every $r_1>r_-$, where $\delta$ and the $C_k$ may depend on $r_1$. Let $\om$ be Hadamard, let \eqref{SCE} hold for all late times with a spherically symmetric electromagnetic field without charges, and let $T^\cl_{ab}\to0$ as $t_*\to\infty$, uniformly for $\rb\ge r_1$. Then
+\textup{(a)} $(g_0,\sU)$ solves \eqref{SCE} with $T^\cl=0$ for $r_-<\rb<r_c+\eps_1$; \textup{(b)} $\ka_+=\ka_c$; \textup{(c)} $K(g_0,m)=0$.
+\end{corollary}
+Nothing is assumed here on $g$ near the inner horizon. But $g_0$ is smooth there, and (c) uses this.
+
+\begin{corollary}[first-order response]\label{C4}
+Let $g_0$ satisfy \textup{(U1)}, $m>0$ and $K\ne0$, let $g$ be in $\cG_\beta(\delta)$ on $\cM$, $\beta>1$, let $\om$ be Hadamard, and let $S$ be a function on $V<0$ near a point $p$ of $\{V=0,\ u>u_0\}$ with $\int|S|\,\varphi_D=o(D^{-1})$ for $D\to0$ and the test functions $\varphi_D$ of \eqref{test}. Then there is no symmetric tensor $h_{ab}$ in $H^1$ near $p$ that satisfies in $V<0$ the $VV$ component of the linearised equation
+\begin{equation}\label{lin}
+\delta R_{VV}[h]-\La h_{VV}=8\pi\,T_{VV}[\om;g]+S .
+\end{equation}
+\end{corollary}
+The function $S$ is there for the response of the matter. A perturbed electromagnetic potential in $H^1$ gives such an $S$ (Section~\ref{sec:proofs}). On the static background this corollary is in \cite[Section~6]{CQ}, and with $C^2$ in place of $H^1$ in \cite{Chen}.
+
+\subsection{Which holes have $K\ne0$}\label{sec:which}
+For RNdS and $m>0$ the number $K$ is the mode sum of \cite{HWZ}, with the factor corrected in \cite[eq.~(14a)]{HKZ}; it converges \cite[Theorems~3, 5]{QCH}. It is continuous in the hole and in $m$ \cite[Theorem~3]{QCH}. The set $\{K=0\}$ is closed and has measure zero, and for all holes outside a closed set of measure zero the zeros in $m$ are discrete \cite[Theorem~4]{QCH}. $K>0$ for all holes close enough to maximal charge \cite[Theorem~2]{QCH}; for such holes linear classical fields are $C^1$ at the inner horizon \cite[Theorem~1]{CQ}. For $(r_-,r_+,r_c)=(\frac{19}{20},1,2)\,r_+$ and $0\le m^2r_+^2\le\frac1{200}$ one has $K>0$, and for $m=0$ the numerical value is $r_+^4K=2.19\cdot10^{-6}$ without error bound \cite[Theorem~8 and the text after it]{QCH}. These papers are preprints and have not been peer reviewed. Theorem~\ref{T1} does not use them.
+
+\subsection{How large is the effect?}\label{sec:size}
+Let $\hbar$ be small and $\beta=2$. As long as the metric stays in the class, \eqref{main} and the equation without classical matter give $R_{VV}=8\pi\hbar K r_-^2(1+o(1))/(r\ka V)^2$. For a freely falling body that crosses the horizon, $V$ is proportional to the proper time $\tau$ that is left. So the curvature that it feels contains the term
+\begin{equation}\label{tidal}
+R_{\tau\tau}\ =\ \frac{8\pi\hbar K}{\ka^2\tau^2}\,\frac{r_-^2}{r^2}\,(1+o(1)) ,
+\end{equation}
+which does not depend on its energy. It reaches the size $1/r_-^2$ of the classical curvature at the time
+\begin{equation}\label{tau2}
+\tau_2=\lP\,\frac{r_-\,(8\pi|K|)^{1/2}}{\ka}.
+\end{equation}
+$K$ scales like $r_+^{-4}$ and $\ka$ like $r_+^{-1}$, so the size of the hole drops out. For the sample hole $(\frac{19}{20},1,2)\,r_+$ with $m=0$ one has $\ka r_+=0.0133$ and $\tau_2=0.53\,\lP$ (numerical, from the value of $K$ above; for small $m>0$ it is nearly the same). So Theorem~\ref{T2}, whose constant $c$ is not explicit, is a statement on about the last half Planck time. For $\beta<2$ the bound is still weaker. Towards maximal charge $\tau_2/\lP$ tends to infinity, because $\ka r_-\to0$ and $r_-^4K$ stays above a positive number \cite[Theorem~2]{QCH}.
+
+At this distance no scalar of the curvature need be large; only the component along the horizon is. An estimate in \cite{Chen} puts the place where fourth-order terms in the equation become as large as the second-order ones much closer to the horizon, at $|V|\sim\lP^2/r_-^2$. But this is an estimate for one kind of correction. We cannot conclude that the semiclassical equation is wrong there, and we cannot conclude that it is right. Theorem~\ref{T1}, in contrast, is a statement on quantum fields on a given space-time and does not depend on this question.
+
+\subsection{Equal temperatures}\label{sec:luke}
+For RNdS $\ka_+=\ka_c$ if and only if $|Q|=M$ \cite{Ro}, \cite[Section~2]{QCH}. For fixed $Q$ and $\La$ one finds on this line
+\begin{equation}\label{dkappa}
+\frac{\dd}{\dd M}(\ka_+-\ka_c)=\frac{(r_c^2-r_+^2)^2}{(r_+r_c)^3}>0 .
+\end{equation}
+So a hole with slightly larger mass is hotter than the cosmological horizon and loses mass, a hole with slightly smaller mass gains mass, and the charge does not change because the field is neutral. This suggests that the equal-temperature hole is the end of the evaporation, reached at an exponential rate proportional to $\hbar$, which is integrable. This argument is heuristic. (In the thermodynamic model of \cite{EKM} the stability of the equal-temperature holes changes at $r_+/r_c\approx0.435$; the sign in \eqref{dkappa} does not change. We have not traced the difference.) In this sense Corollary~\ref{C3}(c) is a statement on the expected end state.
+
+Does $K$ vanish there? In general not, but perhaps for some fields. In \cite[Fig.~5]{HKZ}, for $\La M^2=0.02$, $0.06$ and $0.14$, $K$ is negative up to and including $|Q|=M$ for $m=0$ and for $m^2=\frac23\La$, and positive for $m^2=\frac{20}3\La$. Our values at $|Q|=M$, $\La M^2=0.14$ agree with this: $M^4K=-1.83\cdot10^{-5}$, $-2.51\cdot10^{-6}$ and $3.54\cdot10^{-6}$ \cite[Table~1]{QCH}. $K$ is continuous in $m$, so there should be a mass in between for which $K=0$ at an equal-temperature hole. That $K$ passes through zero when $m$ changes is noted, for other charges, in \cite[Fig.~4]{HKZ}. All this is numerical, without error bounds. So one must not say that a hole cannot settle down with a smooth inner horizon. It can do so only if a second number vanishes.
+
+\section{Tools}\label{sec:tools}
+From here on $C,c>0$ denote constants that may change from line to line; the coefficient in \eqref{intro} is $K/\ka^2$. They depend on the data of the class, not on the state except through $N^n$.
+
+\subsection{Closeness for a finite time}
+Let $\cR$ be a region with a time function $t$, $0\le t\le T_1$, that is past-closed: $J^-(p)\cap\{t\ge0\}\subset\cR$ for $p\in\cR$. It may have future boundaries. We say that metrics $g_i$ on $\cR$ have \emph{bounded geometry} if there are charts of a fixed size $10\rho$ around all points in which the $g_i$ are defined, are uniformly Lorentzian with uniformly spacelike slices $t=$ const, and have $C^k$ norms $\le B_k$ for every $k$. Boundary pieces are smooth with the same uniformity. $\rho$ is so small that the charts are geodesically convex for all $g_i$. Let $d$ be the distance in the charts, and fix $\theta_1>0$ small compared with $\rho$. For $0\le t\le T_1$ consider pairs $(x,x')$ whose times both differ from $t$ by at most $2\theta_1$. They are called \emph{near} if $d(x,x')<2\rho$ and \emph{far} if $d(x,x')\ge\rho$ or if they have no common chart. Far pairs are spacelike separated.
+
+Let $H_g=\frac1{8\pi^2}\bigl[\Delta^{1/2}/\sigma+\sum_{j\le J}v_j\sigma^j\ln(\sigma/\ell^2)\bigr]$ be the Hadamard parametrix with the usual $i\epsilon$, a fixed length $\ell$ and large $J$. The coefficients are symmetric \cite{Mo0}. For a two-point function $w$ on $(\cR,g)$ let
+\begin{equation}\label{N}
+N^n_t(w;g)=\sup_{\rm near}|\dd^{\le n}(w-H_g)|,
+\end{equation}
+and for $w_1,w_2$ on $(\cR,g_1)$, $(\cR,g_2)$
+\begin{equation}\label{D}
+\cD^n_t=\sup_{\rm near}\bigl|\dd^{\le n}\bigl[(w_1-H_{g_1})-(w_2-H_{g_2})\bigr]\bigr|+\sup_{\rm far}|\dd^{\le n}(w_1-w_2)| .
+\end{equation}
+
+\begin{lemma}[far pairs]\label{far}
+Let $w$ be the two-point function of a state on $(\cR,g)$ with $N^n_t(w;g)\le B$. Then $|\dd^{\le n'}w|\le C(B)$ on far pairs, where $n'\to\infty$ as $n\to\infty$ and $C(B)$ does not depend on the distance.
+\end{lemma}
+\begin{proof}
+The argument, positivity and both orders of the two fields, is that of \cite[(84)--(86)]{HWZ}; here the constants are followed. Let $\chi,\chi'$ be cut-offs near $x$ and $x'$, $f_\xi=\chi e^{-i\xi\cdot x}$, $f'_\zeta=\chi'e^{-i\zeta\cdot x'}$. Let $e$ be the vector that represents the state. The Fourier transform of $\chi\chi'w$ at $(\xi,\zeta)$ is the scalar product of the vectors $\Phi(\overline{f_\xi})e$ and $\Phi(f'_\zeta)e$. As the fields commute, it is also the scalar product of $\Phi(\overline{f'_\zeta})e$ and $\Phi(f_\xi)e$. The squares of the norms are Fourier transforms of $\chi\chi w$ and $\chi'\chi'w$ near the diagonal at points $\pm(\xi,-\xi)$, $\pm(\zeta,-\zeta)$. There $w=H_g+(C^n)$. So all four norms are at most $C(1+|\cdot|)^q$ with $q$ given by $H_g$. By the wave front set of $H_g$ the norm of $\Phi(f_\xi)e$ is at most $C(1+|\xi|)^{-N}$ if $\xi$ is outside a small conic neighbourhood $\Gamma$ of \emph{one} half of the null cone, and so is the norm of $\Phi(\overline{f_\xi})e$ if $\xi$ is outside $-\Gamma$; here $N\to\infty$ with $n$. The same holds for $\zeta$. Since $\Gamma\cap(-\Gamma)=\emptyset$, for every $\xi$ one of the two orders gives the bound $C(1+|\xi|)^{-N}(1+|\zeta|)^q$, and for every $\zeta$ one of them gives $C(1+|\zeta|)^{-N}(1+|\xi|)^q$. The geometric mean of the two bounds decays in both variables.
+\end{proof}
+
+\begin{lemma}[finite time]\label{A}
+Let $g_1,g_2$ have bounded geometry on $\cR$, $\|g_1-g_2\|_{C^k(\cR)}\le\mu$ and the same mass $m\le B$. Let $w_1,w_2$ be two-point functions of states with $N^{n'}_0(w_2;g_2)\le B$. If $n'$ and $k$ are large enough, depending on $n$ and $T_1/\rho$, then for $t\le T_1$
+\begin{equation}\label{Aeq}
+N^n_t(w_2;g_2)\le C,\qquad\cD^n_t\le C\,(\cD^{n'}_0+\mu),
+\end{equation}
+and $|T_{ab}[w_1;g_1]-T_{ab}[w_2;g_2]|\le C\,(\cD^{n'}_0+\mu)$ on the slice $t$. To estimate at $x$ (or at a pair) one needs $\cD^{n'}_0$ and $\mu$ only on the causal past of $x$ (or of the pair), slightly enlarged. If $g_1=g_2$ near the slice $t$, then $w_1-w_2$ is there a smooth bisolution with $C^n$ norm $\le C(\cD^{n'}_0+\mu)$.
+\end{lemma}
+\begin{proof}
+Let $P_i=\Box_{g_i}-m^2$, $W_i=w_i-H_{g_i}$ and $F_i=-P_iH_{g_i}$, taken in $x$; as the $v_j$ are symmetric, the same holds in $x'$. The transport equations cancel the singular terms, so $F_i$ is $C^{n''}$, where $n''\to\infty$ with $J$. It depends on the metric in a Lipschitz way from $C^k$ to $C^{n''}$, because $\sigma$, $\Delta$ and $v_j$ are found from geodesics and ordinary differential equations in the convex chart.
+
+\emph{One step of length $\theta_1$.} Let $Y=W_1-W_2$. For $d<3\rho$
+\[P_1Y=F_1-F_2-(P_1-P_2)W_2 .\]
+At time $t$ the function $Y$ is known for $d<2\rho$ from near pairs. For $2\rho\le d<3\rho$ it is $(w_1-w_2)-(H_{g_1}-H_{g_2})$, and $H_{g_1}-H_{g_2}=O(\mu)$ there, because these pairs are spacelike and $\sigma$ is bounded away from $0$. Solve the equation first in $x$, with $x'$ (and its derivatives) fixed near the slice $t$, and then in $x'$. The domain of dependence of a pair with $d<2\rho$ stays in $d<3\rho$ if $\theta_1$ is small. The energy estimate and Sobolev's inequality give the bound for near pairs one step later, with a loss of a fixed number of derivatives. For far pairs $P_1(w_1-w_2)=-(P_1-P_2)w_2$, and $w_2$ is bounded by Lemma~\ref{far}. The past of a far pair consists of pairs with $d\ge\rho/2$; if $d<\rho$, then $w_1-w_2=Y+(H_{g_1}-H_{g_2})$, which is bounded as before. The same argument with $W_2$ alone and with $F_2$ as source gives the first bound in \eqref{Aeq}, which is needed for the term $(P_1-P_2)W_2$. A finite number of steps gives the bounds up to $T_1$. $T_{ab}$ is a differential operator of second order applied to $W$ on the diagonal plus a local expression in $g$ with at most four derivatives. If $g_1=g_2$, then $w_1-w_2=Y$ for near pairs.
+\end{proof}
+The lemma holds for every foliation with bounded geometry. We use it also for slices that contain long pieces of $\{s=\text{const}\}$. Then points with different $t_*$ lie on one slice.
+
+\smallskip\noindent\textbf{States on changed metrics.} If two globally hyperbolic metrics agree in a neighbourhood of a Cauchy surface, a Hadamard state for one of them defines a state for the other that agrees with it near this surface. It is positive, and it is Hadamard \cite{FNW,Rad}. We say that the second state \emph{equals} the first one before the change.
+
+\subsection{Decay outside the inner horizon}
+Let $\Sigma_t=\{t_*=t,\ \rb(s_0+2.5)\le\rb\le r_c+\eps_1\}$, and let $H^N$ be the space $H^N(\Sigma)\times H^{N-1}(\Sigma)$ of data $(\psi,\dd_{t_*}\psi)$. The region between two such slices is past-closed for $g_0$ and for $g$, since $\rb$ decreases towards the future in the black hole and increases beyond the cosmological horizon, and since $\delta_*$ is small. Waves leave through these two boundary pieces, which are spacelike. $S_0(t)$ and $S_g(t,t_0)$ are the solution operators for $g_0$ and $g$.
+
+\begin{lemma}[static hole]\label{Cl}
+For every $N\ge2$ one has $\sup_t\|S_0(t)\|_{H^N\to H^N}<\infty$, and $d_N(\tau):=\sup_{t\ge\tau}\|S_0(t)\|_{H^N\to H^{N-1}}\to0$ for $\tau\to\infty$.
+\end{lemma}
+\begin{proof}
+\emph{Boundedness.} The energy of the Killing field $\dd_t$ does not increase, and it controls $\psi$ itself, because $m>0$. The red-shift at $r_+$ and $r_c$ \cite{DR} gives $f'\le-cf+CE$ for the full energy $f$ and the Killing energy $E$ on $[r_+,r_c]$; the part inside the hole down to $\rb(s_0+2.5)$ is reached in a finite time. Higher $N$ follow by commutation with $\dd_t$, rotations and the red-shift field.
+
+\emph{Decay.} By boundedness it is enough to show that smooth solutions with one angular momentum $l$ tend to zero. In the exterior let $d\rb/ds=\sqrt{ab}$, $\phi=\rb\psi$. Then $\phi_{tt}+A\phi=0$ with $A=-\dd_s^2+\cV$, $\cV=a\bigl(l(l+1)/\rb^2+m^2\bigr)+(ab)'/2\rb=O(e^{-c|s|})$, and
+\begin{equation}\label{pos}
+\int(\phi_s^2+\cV\phi^2)\,ds=\int\Bigl(\rb^2\psi_s^2+a\bigl(l(l+1)+m^2\rb^2\bigr)\psi^2\Bigr)ds>0\qquad(\phi\ne0).
+\end{equation}
+So the spectrum of $A$ on $L^2(\R,ds)$ is $[0,\infty)$ and absolutely continuous, and $0$ is not an eigenvalue. Let $\chi(t_*)$ be $0$ for $t_*\le0$ and $1$ for $t_*\ge1$. Then $\chi\phi$ solves the equation with a source that is supported in $0\le t_*\le1$ and contains the factor $a$. On this set $a=O(e^{-c|t|})$, and for fixed $t$ the support in $s$ has bounded length. So the source is in $L^1(\R_t;L^2(ds))$, and $\chi\phi$ approaches in energy a solution $e^{-itH}\xi$, with $\xi$ in the absolutely continuous subspace of the generator $H$. It tends weakly to $0$ in the energy space. By \eqref{pos} this space embeds into $H^1$ on compact sets of the exterior, so $\phi\to0$ in $L^2$ on compact sets. With $\dd_t$ and the equation this holds for all derivatives. In the inequality $f'\le-cf+CE$ the last term may be replaced by the energy on a compact subset of the exterior. So $f\to0$, and the same holds for higher derivatives. Thus $S_0(t)\to0$ strongly on $H^{N-1}$. The unit ball of $H^N$ is relatively compact in $H^{N-1}$, and strong convergence of bounded operators is uniform on it.
+\end{proof}
+
+\begin{lemma}[metric that settles down]\label{Dl}
+Let $g$ satisfy \textup{(H1)}. For every $N\ge3$ there is $t_0$ such that for $t\ge t_0$: $\|S_g(t,t_0)\|_{H^N\to H^N}\le C$, and
+\begin{equation}\label{Deq}
+\|S_g(t,t_0)\|_{H^N\to H^{N-2}}\ \le\ C\Bigl[d(t-t_0)+\int_{t_0}^td(t-\tau)\,\delta(\tau)\,d\tau\Bigr]\ \longrightarrow\ 0,\qquad d=d_{N-1},
+\end{equation}
+as $t\to\infty$. If \textup{(H1)} holds on $\cM_T$ with $\delta+\eps$, the bounds hold for $t_0\le t<T$ with $\delta+\eps$ in place of $\delta$, if $\eps T$ is small enough.
+\end{lemma}
+\begin{proof}
+\emph{Moved horizons.} The outgoing radial null curves near $r_+$ satisfy $d\rb/dt_*=\lambda(t_*,\rb)$ with $\lambda=\ka_+(\rb-r_+)+O((\rb-r_+)^2)+O(\delta(t_*))$. This flow is repelling, so one curve $r_h(t)$ stays close to $r_+$ for all times. (If the metric is given only up to $T$, take the curve with $r_h(T)=r_+$.) As $\delta$ does not increase, $|r_h(t)-r_+|\le C\int_t^\infty e^{-c(\tau-t)}\delta(\tau)d\tau\le C\delta(t)$, and $r_h'$, $r_h''=O(\delta)$. In the same way there is a curve $r_h^c(t)=r_c+O(\delta(t))$. Let
+\[\Theta=\dd_{t_*}+\bigl(r_h'(t_*)\chi_+(\rb)+(r_h^c)'(t_*)\chi_c(\rb)\bigr)\dd_{\rb}\]
+with cut-offs that are $1$ near $r_+$ and $r_c$. $\Theta$ is tangent to the two null hypersurfaces $\rb=r_h$, $\rb=r_h^c$, and there it is null. Between them it is timelike: near $r_+$ the function $g(\Theta,\Theta)$ vanishes at $r_h$ and has the $\rb$-derivative $-a'(r_+)+O(\rb-r_+)+O(\delta)<0$; away from the horizons it is $-a+O(\delta)$. Its deformation tensor $L_\Theta g$ is $O(\delta)$.
+
+\emph{Boundedness.} Let $f$ be the full energy on $\Sigma_t$ and $E$ the energy of $\Theta$ between the moved horizons. The flux of $E$ through them is $T(\Theta,\Theta)\ge0$ outwards. So $E(t)\le E(t_0)+C\int_{t_0}^t\delta f$. The red-shift inequality is stable under small changes of the metric: $f'\le-cf+CE$. Both together give for $M=\sup_{[t_0,t]}f$ that $M\le Cf(t_0)+CM\int_{t_0}^\infty\delta$. This is where the integrability of $\delta$ is used. For large $t_0$ the last term is absorbed. For higher $N$ commute with $\Theta$, where the commutator with $\Box_g$ is $O(\delta)$ times derivatives of the same total order, with rotations, which are exact symmetries, and with the red-shift field, whose commutator has the good sign at the horizons.
+
+\emph{Decay.} $(\Box_{g_0}-m^2)\psi=(\Box_{g_0}-\Box_g)\psi$, and the $H^{N-2}$ norm of the right side is at most $C\delta(\tau)\|\psi(\tau)\|_{H^N}$. Duhamel's formula with $S_0$ gives \eqref{Deq}. The integral tends to $0$ by dominated convergence, since $d$ is bounded and tends to $0$ and $\delta$ is integrable.
+\end{proof}
+
+\subsection{Transport near the inner horizon}
+\begin{lemma}[transport]\label{El}
+Let $g$ satisfy \textup{(H2)}. \textup{(a)} $(\Box_g-m^2)\psi=0$ is equivalent for $\phi=r\psi$ to
+\begin{equation}\label{wave}
+\phi_{uv}=\cQ\phi,\qquad\cQ=\frac{\Omega^2}4\Bigl(m^2-\frac{\Delta_{S^2}}{r^2}\Bigr)+\frac{r_{uv}}r .
+\end{equation}
+All coefficients of $\cQ$ and their derivatives in $u,v$ are $O(e^{-2\ka s})$, and $\cQ$ commutes with rotations.
+
+\textup{(b)} Let $s'\ge s_0$ and $c'=e^{-\ka s'}$. For a point $z$ with $s_z\ge s'$ and $\sigma\in[s',s_z]$ let $\Xi_\sigma$ be the part of $\{s=s'\}$ in the causal past of the point $(v_z-2\sigma,v_z)$, enlarged by $1$ in $t$ and by $c'$ in the angle. Let $A_\sigma$ be the supremum of $|\dd_{u,v}^i(c'\nabla)^j\phi|$ on $\Xi_\sigma$ for $i,j\le n'$, where $\nabla$ is the gradient on the unit sphere. If $n'$ is large enough, depending on $n$, then for $i,j\le n$
+\begin{equation}\label{trans1}
+|\dd_{u,v}^i(c'\nabla)^j\phi(z)|\le C(1+s_z-s')^q\,A_{s_z},
+\end{equation}
+\begin{equation}\label{trans2}
+|\dd_v\phi(z)-\dd_v\phi(z')|\le C\int_{s'}^{s_z}e^{-2\ka(\sigma-s')}(1+\sigma-s')^qA_\sigma\,d\sigma,\qquad z'=(v_z-2s',v_z).
+\end{equation}
+\textup{(c)} If $\nabla$ takes the place of $c'\nabla$ in the definition of $A_\sigma$, then it may do so in \eqref{trans1}, and \eqref{trans2} holds with the additional factor $e^{-2\ka s'}$ on the right.
+
+\textup{(d)} Let $\Phi(x,x')$ solve \eqref{wave} in both variables, and let $A_\sigma$ be the supremum of the corresponding derivatives on $\Xi_\sigma\times\Xi_\sigma$. Then $|\dd_v\dd_{v'}\Phi(z,z)-\dd_v\dd_{v'}\Phi(z',z')|$ satisfies \eqref{trans2} and \textup{(c)}.
+\end{lemma}
+\begin{proof}
+(a) is a computation; for $h_C$ one uses $\beta>1$. In terms of $t,s$
+\begin{equation}\label{ts}
+\phi_{ss}=\phi_{tt}+\alpha\Delta_{S^2}\phi-\Omega^2m^2\phi-\frac{4r_{uv}}r\phi,\qquad\alpha=\frac{\Omega^2}{r^2} .
+\end{equation}
+Consider in the past of $z$ the energy $E(s)=\half\int[\phi_s^2+\phi_t^2+\alpha|\nabla\phi|^2+\Omega^2m^2\phi^2]\,dt\,d\sigma$. Boundary terms have a good sign, so
+\[E'\le\int\bigl(\half\alpha_s|\nabla\phi|^2+\half m^2(\Omega^2)_s\phi^2\bigr)+C\int\Omega^2|\phi\,\phi_s|\ \le\ C\,\sup\Omega\;E .\]
+Here $\dd_s\ln\Omega^2$ and $\dd_s\ln\alpha$ are $-2\ka+O(e^{-2\ka s})+O(\delta(0))<0$, and $m>0$ was used. As $\int\sup\Omega\,ds<\infty$, $E$ stays bounded. The slices of the past have $t$-length at most $2(s_z-s')$ and angular size $O(c')$, and $\|\phi\|_{L^2}$ grows at most linearly in $s$. Now commute: $c'$ times rotations commute exactly, and $[\dd_t,\cQ]\phi$ is $O(e^{-2\ka(s-s')})$ times $(c'\nabla)^{\le2}\phi$, because $e^{-2\ka s}\Delta=e^{-2\ka(s-s')}c'^2\Delta$. This is integrable in $s$ with every power. Sobolev's inequality in the variables $t$ and $\theta/c'$ gives \eqref{trans1}. Integrate \eqref{wave} in $u$ at fixed $v=v_z$ from $z'$ to $z$, with $u=v_z-2\sigma$. By \eqref{trans1} at the point $(v_z-2\sigma,v_z)$ one has $|\cQ\phi|\le Ce^{-2\ka(\sigma-s')}(1+\sigma-s')^qA_\sigma$. This is \eqref{trans2}. In (c) one has $|\cQ\phi|\le Ce^{-2\ka\sigma}(|\Delta\phi|+|\phi|)$ with bounds for $\nabla^j\phi$ themselves.
+
+(d) Integrate in both variables. The difference is a sum of two single integrals of $\cQ\dd_{v'}\Phi$ and $\dd_v\cQ'\Phi$, with one point fixed at $z'$, and of the double integral of $\cQ\cQ'\Phi$ at the points $(v_z-2\sigma,v_z)$, $(v_z-2\sigma',v_z)$. By \eqref{trans1} in both variables the last integrand is at most $Ce^{-2\ka(\sigma-s')-2\ka(\sigma'-s')}(1+\sigma-s')^q(1+\sigma'-s')^qA_{\max(\sigma,\sigma')}$. One of the two integrations can be carried out.
+\end{proof}
+
+\begin{lemma}[slab]\label{slab}
+Let $\phi$ solve \eqref{wave} in $\{s\ge s_0,\ u_0-1<u\le b+\half\}$. Suppose $|\dd_u^i\nabla^j(e^{\ka(v-b)}\dd_v)^k\phi|\le A$ on $\{u=b+\half\}$ and $|\dd_{u,v}^i\nabla^j\phi|\le A$ on $\{s=s_0,\ u\le b+\half\}$ for sufficiently many $i,j,k$. Then with some $q$
+\[|\dd_{u,v}^i\nabla^j\phi(u,v)|\le CA(1+b-u)^q,\qquad|\dd_v\nabla^j\phi(u,v)|\le CA\,e^{-\ka(v-b)}\quad(v\ge b+\half+2s_0).\]
+\end{lemma}
+\begin{proof}
+Use the same energy on $u\le b+\half$. The flux through $u=b+\half$ is at most $C\int\bigl(\phi_v^2+\Omega^2(|\nabla\phi|^2+\phi^2)\bigr)dv\le CA^2$, so $E\le CA^2(1+b-u)$ in the past of a point with this $u$. This gives $|\nabla^j\phi|\le CA(1+b-u+s)^q$. Integrating \eqref{wave} in $v$ from $s=s_0$ bounds $\phi_u$ by $CA(1+b-u)^q$, since $\cQ=O(e^{-\ka(v-u)})$, and integration in $u$ from $u=b+\half$ removes $s$ from the bound for $\phi$. Finally $\dd_v\phi(u,v)=\dd_v\phi(b+\half,v)-\int_u^{b+1/2}\cQ\phi\,du_1$, and $|\cQ\phi|\le CA\,e^{-\ka(v-u_1)}(1+b-u_1)^q$.
+\end{proof}
+
+\section{Every Hadamard state settles down}\label{sec:settle}
+Write $r_2=\rb(s_0+2.5)$. In this section only (H1) is used.
+
+\begin{proposition}\label{settle}
+Let $\om$ be a Hadamard state on $(\cM,g)$. For all $n$ and $T_0$ the differences
+\[(w_\om-H_g)-(w_\sU-H_{g_0})\ \text{ on near pairs},\qquad w_\om-w_\sU\ \text{ on far pairs that lie on one spacelike slice},\]
+with $r_2\le\rb\le r_c+\eps_1$ and $|t_*-t_*'|\le T_0$, tend to zero in $C^n$ when $t_*,t_*'\to\infty$. On $\cM_T$ with $\delta+\eps$ they are at most $\eta$ if $t_*,t_*'\ge\tau_*$ and $\eps(1+T)\le\eps_*$, where $\tau_*,\eps_*$ depend only on the data listed in Theorem~\ref{T1}\textup{(iii)} and on $n,T_0$.
+\end{proposition}
+\begin{proof}
+For $j\ge1$ let $g_j=g_0+\chi_j(t_*)(g-g_0)$ with $\chi_j=0$ for $t_*\le j$, $\chi_j=1$ for $t_*\ge j+1$. Let $\sU_j$ be the state on $g_j$ that equals $\sU$ for $t_*<j$. The local Hadamard norms of $\sU$ do not depend on time, because $\sU$ and $g_0$ are stationary.
+
+(a) For $t_*\ge2$ the function $w_\om-w_{\sU_1}$ is a smooth bisolution for $g$. Restricted to a slice it is an element of $H^N\otimes H^N$, and $S_g\otimes S_g$ propagates it. By Lemma~\ref{Dl} it tends to zero.
+
+(b) Let $K_j=w_{\sU_j}-w_{\sU_{j+1}}$. For $t_*\ge j+2$ both metrics are $g$, and $K_j$ is a smooth bisolution for $g$. Lemma~\ref{A}, applied to $\sU_j$ and to $\sU_{j+1}$ against $\sU$ on $j\le t_*\le j+3$, bounds its norm at $t_*=j+2$ by $C\delta(j)$. At the time $t$ the sum over $1\le j\le t-3$ is therefore at most
+\[C\sum_j\delta(j)\,\|S_g(t,j+2)\|^2_{H^N\to H^{N-2}} .\]
+Each term tends to zero for $t\to\infty$ and is at most $C\delta(j)$, and $\sum\delta(j)<\infty$. So the sum tends to zero.
+
+(c) Let $J$ be the largest integer below $t-3$. $\sU_J$ on $g$ differs near time $t$ from $\sU$ on $g_0$ by at most $C\delta(J)$, by Lemma~\ref{A} for a time of length at most $4+T_0$. For this one uses a foliation that connects the slice $t_*=J$ with a slice through the pair.
+
+Since $w_\om=(w_\om-w_{\sU_1})+\sum_{j<J}K_j+w_{\sU_J}$, the claim follows. All constants depend only on the listed data. If $\delta$ is replaced by $\delta+\eps$, the sums over $j\le T$ change by at most $C\eps(1+T)$.
+\end{proof}
+This proves Theorem~\ref{T1}(i), since $T_{ab}$ is a local expression in $g$ and in $w-H_g$ on the diagonal.
+
+\begin{remark}\label{unique}
+Take $g=g_0$. If $\om$ is another Hadamard state that is invariant under $t$-translations, then the differences in Proposition~\ref{settle} do not depend on a common translation of both points, so they vanish. Hence the two-point function of a state as in (U1) is unique on this region, and nothing else of the state enters here. For RNdS it is that of the state of \cite{HWZ}. As rotations map $\sU$ to such a state, $\sU$ is invariant under rotations.
+\end{remark}
+
+\section{The comparison state}\label{sec:comp}
+Since $g_{vv}=0$, and since the renormalisation terms depend only on the metric, two Hadamard states on the same metric satisfy
+\begin{equation}\label{diff}
+T_{vv}[\om]-T_{vv}[\om']=\dd_v\dd_{v'}(w_\om-w_{\om'})(x,x) .
+\end{equation}
+We compare with a state that is regular across the inner horizon.
+
+\subsection{Static metric}
+Let $\tilde g_0$ be a static metric of the form \eqref{g0} for $0\le\rb<\infty$ with the following properties. It equals $g_0$ for $r_--\eps_2<\rb<\rb(s_0-2)$. It has a regular centre at $\rb=0$. Its functions $a$, $b$ (we keep the letters) are positive for $\rb<r_-$ and negative for $\rb>r_-$, and for large $\rb$ it is de Sitter space. So $r_-$ is its only horizon. Its maximal extension looks like de Sitter space: it is globally hyperbolic, the Cauchy surface $t=0$ is a three-sphere that consists of two copies of the ball $\rb\le r_-$, the Killing field $\dd_t$ is orthogonal to it and has a static bifurcate horizon with surface gravity $\ka$, and $(U,V)\mapsto(-U,-V)$ is an isometry that exchanges the two wedges, reverses time and leaves the bifurcation sphere pointwise fixed. For $m>0$ there is a Hartle--Hawking--Israel state $\sC$ on it, a Hadamard state on the whole space-time that is invariant under $\dd_t$, by a theorem of Sanders \cite[Theorem~5.3]{Sa}. Its hypotheses hold: the space-time is globally hyperbolic, the Killing field is complete, vanishes exactly on the bifurcation sphere and is orthogonal to a Cauchy surface through it, the surface gravity is constant, there is a wedge reflection, and the potential $m^2$ is positive, stationary and invariant under the reflection. The idea of such a comparison state is from \cite{HWZ}; there it is defined, for RNdS, by modes on the horizon of a space-time of the same kind. In particular $\sC$ is Hadamard near $\{V=0,\ U<0\}$. The region $\{r_-<\rb<\rb(s_0-2)\}$ of the hole is also a region of this space-time, and it is causally convex in both.
+
+By invariance $V^2T_{VV}[\sC]=F(UV)$ with a function $F$. As $T_{VV}[\sC]$ is bounded near the point $U=-1$, $V=0$, $F(x)=O(x^2)$. So
+\begin{equation}\label{TC}
+T_{vv}[\sC;g_0]=O\bigl(e^{-4\ka s}\bigr).
+\end{equation}
+
+\begin{proposition}\label{Kex}
+Let $D_0=w_\sU-w_\sC$ on $s>s_0-2$. For $s\to\infty$
+\begin{equation}\label{Klim}
+\dd_v\dd_{v'}(\rb\rb'D_0)(x,x)\longrightarrow r_-^2K,
+\end{equation}
+with an error $O(e^{-2\ka s}(1+s)^q)$, and the limit \eqref{K} exists.
+\end{proposition}
+\begin{proof}
+$D_0$ is a smooth bisolution for $g_0$ and invariant under common translations. On $s=s_0$ it is bounded with all derivatives for all pairs: for near pairs because the local Hadamard norms are constant along $t$, and for far pairs by Lemma~\ref{far}, applied to $\sU$ and to $\sC$. By \eqref{trans1} with $\nabla$ in place of $c'\nabla$ it grows at most like a power of $s$. By Lemma~\ref{El}(c), (d) from $s'$ to $s$, the function in \eqref{Klim} changes by at most $Ce^{-2\ka s'}(1+s')^q$. So it converges. Call the limit $r_-^2K$. Since $\dd_v\rb=O(e^{-2\ka s})$, \eqref{diff} and \eqref{TC} give $T_{vv}[\sU;g_0]\to K$.
+\end{proof}
+
+\subsection{Changing metric}\label{sec:changing}
+Let $\zeta(s)=0$ for $s\le s_0$ and $\zeta=1$ for $s\ge s_0+1$. For functions $h=(\vs,\vr)$ let $g_0\oplus h$ denote the metric with $\Omega^2=\Omega_0^2(1+\vs)$ and $r=\rb+\vr$. Let
+\[g^\zeta=g_0\oplus\zeta(h_S+h_C),\qquad g^\zeta_S=g_0\oplus\zeta h_S\qquad(s>s_0-1).\]
+The functions $\zeta h$ satisfy \eqref{S}, \eqref{C} with other constants. For $s\ge s_0+1$ one has $g^\zeta=g$. Let $\sC^g$ and $\sC^S$ be the states on $g^\zeta$ and $g^\zeta_S$ that equal $\sC$ for $s<s_0$.
+
+\begin{proposition}\label{Cprop}
+$T_{vv}[\sC^g;g](x)\to0$ as $v_x-u_x\to\infty$, uniformly in $u_x\ge u_0$. On $\cM_T$ with $\delta+\eps$ it is at most $\eta$ if $u_x=u_0$, $v_*\le v_x\le T-1$ and $\eps\le\eps_*$, with $v_*,\eps_*$ as in Theorem~\ref{T1}\textup{(iii)}.
+\end{proposition}
+\begin{proof}
+\emph{Step S: the smooth part, $h_C=0$.} Let $b\ge u_0-1$ and let $Q_b$ be the set $u\in[b,b+3]$, $s\ge s_0$, together with a small piece $0\le V_b\le c_1$ beyond the horizon. $c_1$ is so small that $\rb>r_--\eps_2$ there. In the frame $b$ this is a compact set that does not depend on $b$. By \eqref{S} the function $\zeta h_S$, which vanishes for $s\le s_0$, is smooth in $(u,V_b)$ up to $V_b=0$, with derivatives $\le C\delta(b)$ on $u\in[b,b+3]$, because $\dd_{V_b}=\ka^{-1}e^{\ka(v-b)}\dd_v$. We extend it to $V_b\le c_1$ with the same bounds \cite{See}. (If $g$ is given only for $v<T$, we extend from there in the same way.)
+
+Let $\psi_b(u)=0$ for $u\ge b+2$ and $1$ for $u\le b+1$; so the change is switched on at $u=b+2$, in the past of $u=b+1$. Let $g^b=g_0\oplus\zeta\psi_bh_S$, and let $\sC^b$ be the state on it that equals $\sC$ before the change. On $Q_b$ the metric $g^b$ differs from $g_0$ by $O(\delta(b))$, and $\sC$ is Hadamard there with norms that do not depend on $b$, because it is invariant. Lemma~\ref{A} gives bounded local Hadamard norms for $\sC^b$ on $u\in[b,b+1]$ up to $V_b=0$, in the frame $b$. So $T_{V_bV_b}[\sC^b]$ is bounded and
+\begin{equation}\label{Cb}
+|T_{vv}[\sC^b;g_S](x)|\le C\,e^{-2\ka(v_x-b)}\qquad(u_x\in[b,b+1]).
+\end{equation}
+
+Let $F_b=w_{\sC^{b+1}}-w_{\sC^b}$ on $u\le b+1$. There both metrics are $g_S^\zeta$, and $F_b$ is a smooth bisolution. We claim that $F_b$, multiplied by $rr'$, satisfies the hypothesis of Lemma~\ref{slab} in each variable with $A=C\delta(b)$, when the other variable lies on one of the two initial surfaces $\{u=b+\half\}$ and $\{s=s_0,\ u\le b+\half\}$. If both points have $u\in[b+\half,b+1]$, this is Lemma~\ref{A}, applied to both states against $\sC$. If both are on $s=s_0$, then $F_b=0$, since both states equal $\sC$ there. Let $x$ be on $s=s_0$, $u_x\le b+\half$, and let $x'$ vary. $F_b(x,\cdot)$ solves the equation for $g^b$ with the source $(\Box_{g^b}-\Box_{g^{b+1}})w_{\sC^{b+1}}(x,\cdot)$, which is supported where the metrics differ, in $u'\ge b+1$, $s'\ge s_0$, so $v'\ge b+1+2s_0$. There $u'\ge u_x+\half$ and $v'\ge v_x+\half$. As $u$ decreases and $v$ increases towards the future, these points are spacelike to $x$ and separated from it. By Lemma~\ref{far} $w_{\sC^{b+1}}(x,\cdot)$ is bounded there with its derivatives in the frame $b$, so the source is $O(\delta(b))$, and so is $F_b(x,\cdot)$ on $u'\in[b+\half,b+1]$. This proves the claim.
+
+Lemma~\ref{slab}, used first in $x'$ and then in $x$, gives $|\dd_v\dd_{v'}F_b(x,x)|\le C\delta(b)e^{-2\ka(v_x-b)}$ for $u_x\le b+\half$; for $u_x\in[b+\half,b+1]$ the same bound is Lemma~\ref{A}. $F_b=0$ near $(x,x)$ if $v_x<b+1+2s_0$, because then the past of $x$ does not meet the set where the metrics differ. For the same reason $\sC^S=\sC^{b'}$ near $x$ if $b'\ge v_x$. With $b_x=[u_x]$ and \eqref{diff}
+\begin{equation}\label{Ssum}
+\bigl|T_{vv}[\sC^S;g_S](x)\bigr|\le Ce^{-2\ka(v_x-u_x)}+C\sum_{b=b_x}^{v_x-2s_0}\delta(b)\,e^{-2\ka(v_x-b)}\longrightarrow0 ,
+\end{equation}
+because $\delta(b)\to0$ and the weights sum up near $b\approx v_x$. In the same way the first bound of Lemma~\ref{slab} shows:
+\begin{equation}\label{poly}
+\text{near }x\text{ the derivatives of }w_{\sC^S}-H_{g_S}\text{ in }u,v\text{ and on the sphere are at most }C(1+s_x)^q .
+\end{equation}
+
+\emph{Step C: the part of size $|V|^\beta$.} Let $1=\sum_{n\ge0}\vartheta_n(s)$ for $s\ge s_0$ be a partition of unity with $\vartheta_n$ supported in $|s-s_0-n|\le1$, and $\Theta_n=\sum_{i\ge n}\vartheta_i$. So $\Theta_n=0$ for $s\le s_0+n-1$ and $\Theta_n=1$ for $s\ge s_0+n$. Let
+\[g_{[n]}=g_0\oplus\zeta(h_S+\Theta_nh_C),\qquad\sC_{[n]}\text{ on }g_{[n]}\text{ equal to }\sC\text{ for }s<s_0 .\]
+So in $g_{[n]}$ the part $h_C$ is switched on only at the depth $n$. We have $\sC_{[0]}=\sC^g$, and
+\begin{equation}\label{before}
+\sC_{[n]}=\sC^S\ \text{ for }s\le s_0+n-1 .
+\end{equation}
+
+\emph{One layer.} At depth $n$ put $c=e^{-\ka n}$ and $\tilde g=c^{-2}g$, and use the coordinates $(u,v,y)$ with $y=\theta/c$ on the sphere. For $|s-s_0-n|\le3$ the metrics $c^{-2}g_{[n]}$, $c^{-2}g_{[n+1]}$ have bounded geometry, uniformly in $n$ and in the place: $c^{-2}\Omega^2$ is bounded above and below, $r^2c^{-2}d\sigma^2$ is a sphere of radius of order $1/c$, and all derivatives in $u$, $v$ are bounded by \eqref{S}, \eqref{C}. Field and mass scale as $\tilde w=c^2w$, $\tilde m=cm$. The two metrics differ by the layer $\vartheta_nh_C$, which in these coordinates has the size $\mu_n=C\delta(u-1)e^{-2\beta\ka n}$ with all derivatives.
+
+At the entrance of the layer both states are $\sC^S$ by \eqref{before}. Its scaled local Hadamard norm is bounded uniformly in $n$: by \eqref{poly} $c^2(w-H_{g_S})=O(c^2n^q)$, and the change of the length $\ell$ in $H$ costs $O(c^2|\ln c|)$. The layers are compared in this order, from the deep end, for a reason: the estimate for the layer $n$ does not use the estimates for other layers, so no derivatives are lost in an induction. Far pairs are bounded by Lemma~\ref{far}. By Lemma~\ref{A} for a bounded time the two scaled states differ by $O(\mu_n)$ in the norm $\cD$ for $s_0+n-1\le s\le s_0+n+2$. Under a constant scaling $T_{ab}[c^2\tilde g]=c^{-2}\bigl(\tilde T_{ab}+\ln c^2\cdot\text{local terms}\bigr)$, where the local terms are built from the curvature of $\tilde g$ and $\tilde m$. So for $s_x\in[s_0+n-1,s_0+n+2]$
+\begin{equation}\label{layer}
+\bigl|T_{vv}[\sC_{[n]};g_{[n]}](x)-T_{vv}[\sC_{[n+1]};g_{[n+1]}](x)\bigr|\le C(1+n)\,e^{2\ka n}\mu_n\le C(1+n)\,\delta(u_x-1)\,e^{-2(\beta-1)\ka n} .
+\end{equation}
+
+\emph{Below the layer.} For $s\ge s_0+n+1$ both metrics are $g^\zeta$. So $d_n=w_{\sC_{[n]}}-w_{\sC_{[n+1]}}$ is there a smooth bisolution for $g^\zeta$. On the slice $s'=s_0+n+\frac32$ and with $c'=e^{-\ka s'}$, $|\dd_{u,v}^i(c'\nabla)^jd_n|\le Ce^{2\ka n}\mu_n$ in both variables, for near and for far pairs. In Lemma~\ref{El}(d) the set $\Xi_\sigma$ has $u\ge v_x-2\sigma-2$. Therefore, for $s_x\ge s'$,
+\begin{equation}\label{below}
+|\dd_v\dd_{v'}(rr'd_n)(x,x)|\le Ce^{-2(\beta-1)\ka n}\Bigl[\delta(v_x-2s'-3)+\int_{s'}^{s_x}e^{-2\ka(\sigma-s')}(1+\sigma-s')^q\,\delta(v_x-2\sigma-3)\,d\sigma\Bigr]
+\end{equation}
+with $\delta(\tau):=\delta(0)$ for $\tau<0$. The derivative of $r$ is $O(e^{-2\ka s})$. So without $rr'$ only a term $O(e^{-2(\beta-1)\ka n}e^{-2\ka s_x}(1+s_x)^q)$ is added, and its sum over $n$ tends to zero.
+
+\emph{Sum.} If $s_x\le s_0+N$, then $\sC_{[N+1]}=\sC^S$ near $x$ by \eqref{before}. So $T_{vv}[\sC^g;g](x)-T_{vv}[\sC^S;g_S](x)$ is the sum over $0\le n\le N$ of the differences in \eqref{layer}, and for $n\le N-2$ they are $\dd_v\dd_{v'}d_n(x,x)$ by \eqref{diff}. Since $\beta>1$, the bounds \eqref{layer} and \eqref{below} have a convergent majorant $C\delta(0)\sum(1+n)e^{-2(\beta-1)\ka n}$. For fixed $n$ and fixed $\sigma-s'$ the arguments of $\delta$ in \eqref{below} tend to infinity with $v_x$, and the two or three terms with $n$ close to $N$ tend to zero as $s_x\to\infty$. So the sum tends to zero. With \eqref{Ssum} this is the claim. An additional $\eps$ changes all sums by $O(\eps)$.
+\end{proof}
+
+\section{Proof of Theorem \ref{T1}}\label{sec:proof1}
+$K$ exists by Proposition~\ref{Kex}, and (i) is proved in Section~\ref{sec:settle}. Let $s_x\ge s_0+2$. Near $x$ the metric is $g=g^\zeta$. Let $\sU^\zeta$ be the state on $g^\zeta$ that equals $\sU$ for $s<s_0$. By \eqref{diff}
+\begin{equation}\label{split}
+T_{vv}[\om;g](x)=T_{vv}[\sC^g;g](x)+\dd_v\dd_{v'}(D_1+D_2)(x,x),\qquad D_1=w_\om-w_{\sU^\zeta},\quad D_2=w_{\sU^\zeta}-w_{\sC^g} .
+\end{equation}
+The first term tends to $0$ by Proposition~\ref{Cprop}.
+
+\emph{$D_2$.} It is a smooth bisolution for $g^\zeta$ that equals $D_0$ for $s\le s_0$. Fix $d>1$. For $v\to\infty$ the metric $g^\zeta$ tends to $g_0$ with all derivatives on $s_0\le s\le s_0+d$ in the past of the point $(s_0+d,v)$, because $u\ge v-2s_0-2d$ there. So $\dd_v\dd_{v'}(rr'D_2)$ at this point tends to the corresponding value for $\rb\rb'D_0$. By Lemma~\ref{El}(c), (d) from $s'=s_0+d$ on, for $g^\zeta$ and for $g_0$, both change by at most $Ce^{-2\ka d}(1+d)^q$ on the way to larger $s$ at fixed $v$. With \eqref{Klim}
+\[\limsup\bigl|\dd_v\dd_{v'}(rr'D_2)(x,x)-r_-^2K\bigr|\le Ce^{-2\ka d}(1+d)^q ,\]
+and $d$ is arbitrary.
+
+\emph{$D_1$.} For $s\ge s_0+1$ it is a smooth bisolution for $g$. Let $s'=s_0+\frac32$. On this slice $D_1$ is bounded for all pairs with all derivatives, by Lemma~\ref{far} for $\om$ and $\sU^\zeta$, whose local Hadamard norms are bounded there. For pairs with both times tending to infinity and bounded difference $D_1$ tends to $0$: compare $\om$ on $g$ with $\sU$ on $g_0$ by Proposition~\ref{settle}, and $\sU^\zeta$ on $g^\zeta$ with $\sU$ on $g_0$ by Lemma~\ref{A} for $s_0\le s\le s_0+2$. For fixed $\sigma$ the set $\Xi_\sigma\times\Xi_\sigma$ of Lemma~\ref{El} contains only such pairs. So $A_\sigma\to0$ for fixed $\sigma$ as $v_x\to\infty$, and $A_\sigma\le C$. By (d) and dominated convergence $\dd_v\dd_{v'}(rr'D_1)(x,x)\to0$.
+
+\emph{Conclusion.} For a bisolution $D$ one has $\dd_v\dd_{v'}D=(rr')^{-1}\dd_v\dd_{v'}(rr'D)$ up to terms with a factor $r_v$ or $r_{v'}$. These tend to zero, because $r_v=O(e^{-2\ka s})$ and $D_1,D_2$ and their derivatives grow at most like a power of $s$. So $T_{vv}[\om;g](x)-r_-^2K/r(x)^2\to0$. Moreover $|r(u,v)-r_\infty(u)|\le Ce^{-2\ka s}$ and $T_{vv}=(\ka V)^2T_{VV}$, which gives (ii). All limits are uniform in $u\ge u_0$, since $v\ge(v-u)+u_0$. For (iii) one replaces $\delta$ by $\delta+\eps$ in the bounds; they depend only on the listed data, and the additional terms are $O(\eps(1+T))$.\hfill$\qed$
+
+\section{Proofs of the consequences}\label{sec:proofs}
+\subsection{Theorem \ref{T2}}
+For $g=\Omega^2du\,dv+r^2d\sigma^2$
+\begin{equation}\label{Rvv}
+R_{vv}=-\frac2r\bigl(r_{vv}-r_v\,\dd_v\ln\Omega^2\bigr) .
+\end{equation}
+For RNdS this vanishes. For $g_\hbar$ in the class with $\delta+\eps_\hbar$ and $\beta\le2$
+\begin{equation}\label{Rbound}
+|R_{vv}|\le C\,(\delta(u_0)+\eps_\hbar)\,e^{-\beta\ka(v-u_0)}\qquad\text{on }u=u_0 .
+\end{equation}
+Indeed, $\dd_v\ln\Omega_0^2=-\ka+O(e^{-\ka(v-u)})$, and for a function of $(u,V)$ one has $\dd_v^2+\ka\dd_v=\ka^2V^2\dd_V^2$. So the terms that are linear in $\vr_S$ and $\vs_S$ are $O((\delta+\eps_\hbar)e^{-2\ka(v-u)})$. The terms with $\vr_C$, $\vs_C$ are $O((\delta+\eps_\hbar)e^{-\beta\ka(v-u)})$ by \eqref{C}, and products contain the factor $r_v=O(e^{-\ka(v-u)})$.
+
+Put $\eta=|K|/4$ in Theorem~\ref{T1}(iii). Let $\ell_\hbar=\frac2{\beta\ka}\ln\frac1\hbar$, $T'=\min(T_\hbar,\ell_\hbar+1)$ and $v'=T'-1$. The metric is also in the class on $\cM_{T'}$, and $\eps_\hbar(1+T')\to0$. If $v'\le v_*$ and $\hbar$ is so small that $\ell_\hbar>v_*$, then $T_\hbar\le v_*+1$, and \eqref{bound} is clear for small $\hbar$. Otherwise Theorem~\ref{T1}(iii) holds at $x'=(u_0,v')$. For small $\delta_*$ and large $v_*$ one has $r_-^2/r(x')^2\ge\frac34$, so $T_{vv}[\om_\hbar;g_\hbar](x')$ has the sign of $K$ and absolute value at least $\half|K|$. We claim
+\begin{equation}\label{lower}
+2\pi\hbar|K|\ \le\ C\,(\delta(u_0)+\eps_\hbar)\,e^{-\beta\ka(v'-u_0)} .
+\end{equation}
+If $K>0$, then $\cT_\hbar\ge0$, and \eqref{approx} gives $R_{vv}(x')\ge4\pi\hbar K-2\pi\hbar K$. If $K<0$, it gives $|R_{vv}(x')|+8\pi|\cT_\hbar(v')|\ge4\pi\hbar|K|-2\pi\hbar|K|$. With \eqref{Rbound} and \eqref{Tcl} this is \eqref{lower}. If $v'=\ell_\hbar$, the right side is at most $C\hbar^2$, which is impossible for small $\hbar$. So $v'=T_\hbar-1$, and \eqref{lower} is \eqref{bound}.\hfill$\qed$
+
+\subsection{Corollary \ref{C3}}
+(a) Shift the time by $\tau\to\infty$. By (H1) the left side of \eqref{SCE} converges to that of $g_0$ for every $\rb>r_-$. The electromagnetic field is given by constant charges and the area radius, so $T^\elm_{ab}$ converges. By Theorem~\ref{T1}(i), used for every $r_1>r_-$, $T_{ab}[\om;g]$ converges to $T_{ab}[\sU;g_0]$.
+
+(b) $g_0$ is static, so $R_{ts}=0$, $T^\elm_{ts}=0$, and the local terms in $T_{ts}$ vanish. Hence $T_{ts}[\sU;g_0]=0$ in the exterior. Let $\sU'$ be the time reverse of $\sU$ in the exterior. The parametrix is invariant under time reversal, so $T_{ts}[\sU]=\half(T_{ts}[\sU]-T_{ts}[\sU'])$ is a sum of the fluxes of the modes. By (U2) and the conservation of the flux of each mode
+\begin{equation}\label{flux}
+\rb^2\,T_{ts}[\sU]=\sum_{l\ge0}\frac{2l+1}{8\pi^2}\int_0^\infty\om\,\tau_l(\om)\,\bigl[N_c(\om)-N_+(\om)\bigr]\,d\om,\qquad N_j=\frac1{e^{2\pi\om/\ka_j}-1},
+\end{equation}
+where $\tau_l>0$ is the transmission probability of the exterior; see \cite{HWZ,HKZ} for RNdS. The bracket has the sign of $\ka_c-\ka_+$ for every $\om>0$. So $\ka_c=\ka_+$.
+
+(c) For the static metric \eqref{g0}, formula \eqref{Rvv} gives
+\begin{equation}\label{Rstat}
+R_{vv}[g_0]=-\frac{a^2}{4\rb}\Bigl(\frac ba\Bigr)' .
+\end{equation}
+As $a$ and $b/a$ are smooth at $r_-$ and $a(r_-)=0$, $R_{vv}[g_0]\to0$ for $\rb\to r_-$. By (a) $8\pi\hbar T_{vv}[\sU;g_0]\to0$. So $K=0$.\hfill$\qed$
+
+\subsection{Corollary \ref{C4}}
+In coordinates $(U,V,\theta)$ near $p$ the linearised Ricci tensor has the form $\dd(q_1\dd h)+q_2\dd h+q_3h$ with $q_1$ in $C^1$, $q_2$ bounded and $q_3=O(1+|V|^{\beta-2})$, by \eqref{S} and \eqref{C}. Let $\eta_1\ge0$ be a bump function of $(U,\theta)$ and $k\ge0$ one on $[1,2]$, and
+\begin{equation}\label{test}
+\varphi_D=\eta_1(U,\theta)\,k(-V/D),\qquad\Sigma_D=\operatorname{supp}\varphi_D\subset\{-2D\le V\le-D\} .
+\end{equation}
+Suppose $h\in H^1$. Then $\|\dd h\|_{L^2(\Sigma_D)}\to0$, $\|\dd\varphi_D\|_{L^2}\le CD^{-1/2}$, and $\|h\|_{L^2(\Sigma_D)}\le CD^{1/2}\|h\|_{H^1}$, because the restrictions of $h$ to $V=$ const are bounded in $L^2$. So the left side of \eqref{lin}, tested with $\varphi_D$, is at most
+\[o(1)\,D^{-1/2}+C\,D^{1/2}+C\,(1+D^{\beta-2})\,D^{1/2}D^{1/2}\ =\ o(D^{-1/2})+O(D^{\beta-1}) .\]
+On the right $S$ contributes $o(D^{-1})$, and by Theorem~\ref{T1}(ii) $\bigl|\int T_{VV}[\om;g]\,\varphi_D\bigr|\ge cD^{-1}$ with $c>0$. For $D\to0$ this is a contradiction. The response of the electromagnetic field, with a perturbed potential in $H^1$, contributes to $S$ terms that are bounded by $C(|\dd h|+|\dd\delta A|+|h|)$, and their integral against $\varphi_D$ is $o(D^{1/2})$.\hfill$\qed$
+
+\section{Remarks}\label{sec:rem}
+\subsection{Why $\beta>1$}\label{sec:edge}
+For $\beta=1$ the series in Step C of Proposition~\ref{Cprop} diverges. This is not only a defect of the proof. $T_{ab}$ contains the tensors $I_{ab}$, $J_{ab}$ with terms like $\nabla_V\nabla_VR$. If $R\sim|V|^{\beta-1}$, such a term is of the order $|V|^{\beta-3}$, and this is $o(V^{-2})$ exactly for $\beta>1$. With $R\sim A\ln(-V)$ it is of the order $V^{-2}$ and can balance the quantum flux. Chen \cite{Chen} found formal solutions of this type, in which $\ln\Omega^2$ contains $V\ln(-V)$. They sit at $\beta=1$ up to the logarithm. Their amplitude does not go to zero with $\hbar$, since both terms in the balance are proportional to $\hbar$. So for the equation with fourth-order terms the class cannot be extended to continuous metrics with square integrable Christoffel symbols by an argument of this kind. For the first-order response it can (Corollary~\ref{C4}).
+
+\subsection{The conjecture of Ju\'arez-Aubry}\label{sec:conj}
+Conjecture~9 of \cite{JA} (see also \cite{JA2}) concerns coupled solutions of the semiclassical Einstein--Klein--Gordon equations. As we read it, it asks whether generically the subtracted two-point function $w-H$ fails to be locally integrable across a Cauchy horizon. We do not decide this. In our class the proof shows only that for neighbouring points at comparable depth $w-H$ grows at most like a power of $\ln|V|$. This points to a locally integrable function, but pairs of points at very different depths were not treated. A flux that diverges like $V^{-2}$ is a different property; for static holes this remark is made in \cite{Chen}.
+
+\subsection{Two dimensions}
+For a massless field in two dimensions with $g=e^{2\nu}du\,dv$ one has $T_{vv}=-\frac1{12\pi}\bigl[(\dd_v\nu)^2-\dd_v^2\nu\bigr]+t(v)$, where $t(v)$ depends only on the incoming radiation and tends to $\ka_c^2/48\pi$ for states that settle down to the Unruh state. In the class $\dd_v\nu\to-\half\ka$ and $\dd_v^2\nu\to0$ at the inner horizon. So $T_{vv}\to(\ka_c^2-\ka_-^2)/48\pi$, the value for the static hole \cite[Section~3]{HWZ}. This agrees with Theorem~\ref{T1}. In two dimensions every $\beta>0$ would do, because there are no fourth-order terms.
+
+\subsection{Classical solutions and the class}
+Consider a spherically symmetric classical scalar field that decays like $e^{-\alpha v}$ along the horizons and inside the hole. Its flux is $T^\cl_{vv}\sim e^{-2\alpha v}$. One expects that the metric is in the class with $\beta=\min(2,2\alpha/\ka)$ and $\delta(u)=Ce^{-2\alpha u}$, and then $\beta>1$ means $\alpha>\ka/2$. This is the classical threshold for square integrable first derivatives \cite{HV,CCDHJ}. For $\ka/2<\alpha\le\ka$ the bound \eqref{bound} is, up to constants, the place where the quantum flux $\hbar|K|$ becomes as large as the classical flux. Decay in the exterior is proved for small spherically symmetric perturbations in \cite[Theorem~2]{WE}. We have not verified \eqref{S} and \eqref{C} for such solutions.
+
+\subsection{Is there anything to which Theorem \ref{T2} applies?}
+We have no proof of existence for exact solutions. For the first-order response the following is a sketch and not a proof. The equation $r_{vv}+\ka r_v\approx-4\pi\hbar r_-K$ gives $r_v\to-4\pi\hbar r_-K/\ka$. This is the formula of \cite[eq.~(10)]{McM} in our notation. The change of the metric is $O(\hbar(1+v))$ with first derivatives $O(\hbar)$. It fits into $\eps_\hbar$ with $\eps_\hbar=1/\ln^2(1/\hbar)$ as long as $|V|\ge C(\hbar\ln^2(1/\hbar))^{1/\beta}$. So first-order solutions should satisfy the hypotheses up to this distance, and the power of $\hbar$ in \eqref{bound} should be right up to logarithms.
+
+\subsection{Cases that are not treated}
+\emph{Rotation.} One needs decay for metrics that approach Kerr--de Sitter space without a globally causal Killing field, and a comparison state without the symmetry that is used in Section~\ref{sec:comp}. $K$ then depends on the latitude. \emph{$\La=0$.} The slices are not compact, and one needs a condition that excludes incoming radiation \cite[footnote~3]{HWZ}, because this would change the coefficient. \emph{$m=0$.} The spherical mode has no Unruh state. \emph{Non-minimal coupling} adds the terms $\xi(R_{vv}-\nabla_v\nabla_v)\langle\Phi^2\rangle$ to the flux. \emph{Metrics without symmetry} are excluded by the use of \eqref{wave} and of the moved horizons in Lemma~\ref{Dl}.
+
+\subsection{Program, search, status}\label{sec:search}
+The proofs are by hand. A small program tests formulas and one model computation, not the estimates: the identities \eqref{wave}, \eqref{Rvv}, \eqref{Rstat} and \eqref{dkappa}, the sample hole of Section~\ref{sec:size}, the size of \eqref{Rbound}, the limit in two dimensions, and the stability of $\dd_v\phi$ for one partial wave on a metric that settles down. Each test contains a control that has to fail. It is at
+\begin{center}\url{https://github.com/arhancanli/quantavane-inner-horizon-back-reaction}\end{center}
+
+\smallskip\noindent\textbf{Search for earlier work.} On 30 December 2026 we looked in INSPIRE at the papers since June 2026 that cite \cite{HWZ}, at all papers that cite \cite{HK} or \cite{JA}, and at titles since August 2026 with the words inner horizon or Cauchy horizon; in Physics Commons at the entries of the second half of December 2026 that mention Cauchy horizons, by title, and at \cite{Chen} in full. On 31 December 2026 we looked again at \cite{Chen}, which was unchanged, and at the newest titles in both places. The papers cited in Section~\ref{sec:earlier} were partly read as abstracts only. Zenodo, HAL and MathOverflow were not searched for this paper. We found no earlier version of Theorem~\ref{T1}, and we make no claim of priority.
+
+\smallskip\noindent\textbf{Status.} This is a preprint. It has not been peer reviewed. AI tools were used for assistance in all parts of this work: the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{Ar} G.~Arad, Numerical investigation of the interior geometry of semiclassical evaporating spherical charged black holes, arXiv:2509.04385.
+\bibitem{ALS} J.~Arrechea, S.~Liberati, M.~Spadafora, Semiclassical black hole--white hole transitions: an analytical treatment, arXiv:2608.03538.
+\bibitem{BBCG1} C.~Barcel\'o, V.~Boyanov, R.~Carballo-Rubio, L.~J.~Garay, Black hole inner horizon evaporation in semiclassical gravity, Class.\ Quantum Grav.\ 38 (2021) 125003, arXiv:2011.07331.
+\bibitem{BBCG2} C.~Barcel\'o, V.~Boyanov, R.~Carballo-Rubio, L.~J.~Garay, Classical mass inflation versus semiclassical inner horizon inflation, Phys.\ Rev.\ D 106 (2022) 124006, arXiv:2203.13539.
+\bibitem{BHS} V.~Boyanov, D.~Hilditch, A.~Semi\~ao, Semiclassical evolution of a dynamically formed spherical black hole with an inner horizon, Class.\ Quantum Grav.\ 43 (2026) 025007, arXiv:2506.04845.
+\bibitem{BO} C.~Breen, A.~C.~Ottewill, Hadamard renormalization of the stress energy tensor in a spherically symmetric black hole space-time with an application to lukewarm black holes, Phys.\ Rev.\ D 85 (2012) 084029, arXiv:1112.3048.
+\bibitem{QCH} A.~Canli, The quantum energy flux at the Cauchy horizon of a Reissner--Nordstr\"om--de Sitter black hole: sign near extremality and non-vanishing for almost all parameters, preprint, version 1.1 (2026), \url{https://github.com/arhancanli/quantavane-quantum-cauchy-horizon}. The letter $m$ there is our $m^2$.
+\bibitem{CQ} A.~Canli, Inner horizons of nearly extremal Reissner--Nordstr\"om--de Sitter black holes: classically regular, quantum mechanically singular, preprint, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum}.
+\bibitem{WE} A.~Canli, Smooth spherically symmetric perturbations of near-extremal Reissner--Nordstr\"om--de Sitter black holes: exterior stability and weak extensions across the inner horizon, preprint, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-inner-horizon-weak-extensions}.
+\bibitem{CDLV} R.~Carballo-Rubio, F.~Di Filippo, S.~Liberati, M.~Visser, Semiclassical regularity of compact trapped regions: from dynamical horizons to inner extremality, Phys.\ Rev.\ D 114 (2026) 104008, arXiv:2607.03916.
+\bibitem{CCDHJ} V.~Cardoso, J.~L.~Costa, K.~Destounis, P.~Hintz, A.~Jansen, Quasinormal modes and strong cosmic censorship, Phys.\ Rev.\ Lett.\ 120 (2018) 031103, arXiv:1711.10502.
+\bibitem{CPT} M.~Casals, L.~Pisani, P.~Taylor, Massive quantum divergence on the Cauchy horizon of a black hole, arXiv:2609.10755.
+\bibitem{Chen} T.~Chen (The University of Texas at Austin), entry of 29 December 2026 on problem PC-5842 in Physics Commons, \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/12948} (self-published; read in the version of 30 December 2026).
+\bibitem{DR} M.~Dafermos, I.~Rodnianski, Lectures on black holes and linear waves, Clay Math.\ Proc.\ 17 (2013) 97--205, arXiv:0811.0354.
+\bibitem{Ea} D.~A.~Easson, The fate of Reissner--Nordstr\"om--de Sitter black holes: nonequilibrium discharge and evaporation, JHEP 07 (2026) 212, arXiv:2605.20349.
+\bibitem{EKM} H.~El Moumni, J.~Khalloufi, K.~Masmar, Critical inter-horizon thermal dynamics on the lukewarm Reissner--Nordstr\"om--de Sitter manifold, arXiv:2605.26122.
+\bibitem{FH} K.~Fredenhagen, R.~Haag, On the derivation of Hawking radiation associated with the formation of a black hole, Commun.\ Math.\ Phys.\ 127 (1990) 273--284.
+\bibitem{FNW} S.~A.~Fulling, F.~J.~Narcowich, R.~M.~Wald, Singularity structure of the two-point function in quantum field theory in curved spacetime. II, Ann.\ Phys.\ 136 (1981) 243--272.
+\bibitem{GMMPS} S.~Galanda, P.~Meda, S.~Murro, N.~Pinamonti, G.~Schmid, The semiclassical Einstein--Klein--Gordon system: asymptotic analysis of Minkowski spacetime, arXiv:2604.01047.
+\bibitem{GNM} H.~Ghaffarnejad, H.~Neyad, M.~A.~Mojahedi, Evaporating quantum lukewarm black holes final state from back-reaction corrections of quantum scalar fields, Astrophys.\ Space Sci.\ 346 (2013) 497--506, arXiv:1305.6914.
+\bibitem{GMS} S.~E.~Gralla, M.~Mizuno, S.~Salamat, Universality of the Unruh state, arXiv:2612.17146.
+\bibitem{HK} P.~Hintz, C.~K.~M.~Klein, Universality of the quantum energy flux at the inner horizon of asymptotically de Sitter black holes, Class.\ Quantum Grav.\ 41 (2024) 075006, arXiv:2310.19655.
+\bibitem{HV} P.~Hintz, A.~Vasy, Analysis of linear waves near the Cauchy horizon of cosmological black holes, J.\ Math.\ Phys.\ 58 (2017) 081509, arXiv:1512.08004.
+\bibitem{HKZ} S.~Hollands, C.~Klein, J.~Zahn, Quantum stress tensor at the Cauchy horizon of the Reissner--Nordstr\"om--de Sitter spacetime, Phys.\ Rev.\ D 102 (2020) 085004, arXiv:2006.10991.
+\bibitem{HW} S.~Hollands, R.~M.~Wald, Conservation of the stress tensor in interacting quantum field theory in curved spacetimes, Rev.\ Math.\ Phys.\ 17 (2005) 227--312, arXiv:gr-qc/0404074.
+\bibitem{HWZ} S.~Hollands, R.~M.~Wald, J.~Zahn, Quantum instability of the Cauchy horizon in Reissner--Nordstr\"om--deSitter spacetime, Class.\ Quantum Grav.\ 37 (2020) 115009, arXiv:1912.06047.
+\bibitem{JA} B.~A.~Ju\'arez-Aubry, Quantum strong cosmic censorship and black hole evaporation, Class.\ Quantum Grav.\ 41 (2024) 195027, arXiv:2305.01617.
+\bibitem{JA2} B.~A.~Ju\'arez-Aubry, Recent developments in semiclassical gravity, J.\ Phys.\ Conf.\ Ser.\ 3177 (2026) 012141, arXiv:2509.02051.
+\bibitem{Li} Y.~Li, Finite mass response to vanishing perturbations at Cauchy horizons, arXiv:2610.31691.
+\bibitem{MZ} J.~Matyjasek, K.~Zwierzchowska, Semiclassical lukewarm black holes, Phys.\ Rev.\ D 85 (2012) 024009, arXiv:1110.0041.
+\bibitem{McM} T.~McMaken, Backreaction from quantum fluxes at the Kerr inner horizon, Phys.\ Rev.\ D 110 (2024) 045019, arXiv:2405.13221.
+\bibitem{Mo0} V.~Moretti, Proof of the symmetry of the off-diagonal Hadamard/Seeley--deWitt's coefficients in $C^\infty$ Lorentzian manifolds by a ``local Wick rotation'', Commun.\ Math.\ Phys.\ 212 (2000) 165--189, arXiv:gr-qc/9908068.
+\bibitem{Mo} V.~Moretti, Comments on the stress-energy tensor operator in curved spacetime, Commun.\ Math.\ Phys.\ 232 (2003) 189--221, arXiv:gr-qc/0109048.
+\bibitem{Rad} M.~J.~Radzikowski, Micro-local approach to the Hadamard condition in quantum field theory on curved space-time, Commun.\ Math.\ Phys.\ 179 (1996) 529--553.
+\bibitem{Ro} L.~J.~Romans, Supersymmetric, cold and lukewarm black holes in cosmological Einstein--Maxwell theory, Nucl.\ Phys.\ B 383 (1992) 395--415, arXiv:hep-th/9203018.
+\bibitem{Sa} K.~Sanders, On the construction of Hartle--Hawking--Israel states across a static bifurcate Killing horizon, Lett.\ Math.\ Phys.\ 105 (2015) 575--640, arXiv:1310.5537.
+\bibitem{SM} A.~Shahbazi-Moghaddam, The structure of quantum singularities on a Cauchy horizon, JHEP 07 (2025) 218, arXiv:2411.11948.
+\bibitem{See} R.~T.~Seeley, Extension of $C^\infty$ functions defined in a half space, Proc.\ Amer.\ Math.\ Soc.\ 15 (1964) 625--626.
+\bibitem{WY} E.~Winstanley, P.~M.~Young, Vacuum polarization for lukewarm black holes, Phys.\ Rev.\ D 77 (2008) 024008, arXiv:0708.3820.
+\bibitem{ZLO} N.~Zilberman, A.~Levi, A.~Ori, Quantum fluxes at the inner horizon of a spherical charged black hole, Phys.\ Rev.\ Lett.\ 124 (2020) 171302, arXiv:1906.11303.
+\end{thebibliography}
+\end{document}
